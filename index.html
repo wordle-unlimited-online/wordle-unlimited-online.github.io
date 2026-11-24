@@ -1,8 +1,10 @@
+
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
+
   <title>Wordle Unlimited</title>
 
   <meta name="description" content="Play Wordle Unlimited online for free. Enjoy unlimited Wordle puzzles without waiting for the next day. Improve your vocabulary with endless five-letter word challenges." />
@@ -16,7 +18,7 @@
   <meta property="og:url" content="https://wordle-unlimited-online.github.io/" />
   <meta property="og:image" content="https://wordle-unlimited-online.github.io/img/og_1200x630.png" />
 
-  <!-- FAQ schema for Google -->
+  <!-- FAQ Schema -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -50,57 +52,145 @@
   }
   </script>
 
-  <!-- Page styling -->
+  <!-- Existing stylesheet -->
   <link rel="stylesheet" href="style.css">
 
-  <!-- Do NOT load the game JS here. The game is loaded inside game.html (iframe). -->
+  <!-- Google Publisher Tag: Load only once -->
+  <script async
+    src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"
+    crossorigin="anonymous">
+  </script>
 
-<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
-<script>
-  window.googletag = window.googletag || {cmd: []};
-  var anchorSlot;
-  googletag.cmd.push(function() {
-    anchorSlot = googletag.defineOutOfPageSlot('/21849154601,23079347111/Ad.Plus-Anchor', googletag.enums.OutOfPageFormat.BOTTOM_ANCHOR);
-    if (!anchorSlot) return;
-    anchorSlot.addService(googletag.pubads());
-    googletag.pubads().enableSingleRequest();
-    googletag.enableServices();
-    googletag.display(anchorSlot);
-  });
-  setInterval(function(){ if (anchorSlot) googletag.pubads().refresh([anchorSlot]); }, 30000);
-</script>
+  <!-- Game and Sidebar Layout -->
+  <style>
+    /* Game + Sidebar container */
+    .game-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 300px;
+      gap: 24px;
+      align-items: start;
+      width: min(1200px, calc(100% - 32px));
+      margin: 20px auto;
+    }
 
-  <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
-<script>
-  window.googletag = window.googletag || {cmd: []};
-  googletag.cmd.push(function() {
-    var interstitialSlot = googletag.defineOutOfPageSlot('/21849154601,23079347111/Ad.Plus-Interstitial', googletag.enums.OutOfPageFormat.INTERSTITIAL);
-    if (interstitialSlot) interstitialSlot.addService(googletag.pubads());
-    googletag.pubads().enableSingleRequest();
-    googletag.enableServices();
-    googletag.display(interstitialSlot);
-  });
-</script>
+    /* Main game container */
+    .game-layout .game-frame-wrap {
+      width: 100%;
+      max-width: none;
+      min-width: 0;
+      margin: 0;
+      overflow: hidden;
+    }
 
+    .game-layout #game-iframe {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      border: 0;
+    }
 
-  
+    /* Advertisement sidebar */
+    .game-ad-sidebar {
+      width: 100%;
+      min-width: 0;
+      position: relative;
+    }
+
+    .game-ad-inner {
+      width: 100%;
+      max-width: 300px;
+      margin: 0 auto;
+      position: sticky;
+      top: 20px;
+    }
+
+    /* Responsive ad slot */
+    .adplus-sidebar-slot {
+      width: 100%;
+      max-width: 100%;
+      min-height: 250px;
+      margin: 16px auto;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .adplus-sidebar-slot iframe {
+      display: block;
+      max-width: 100%;
+      margin: 0 auto;
+    }
+
+    /* Tablet and mobile */
+    @media (max-width: 900px) {
+      .game-layout {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+      }
+
+      .game-ad-sidebar {
+        width: 100%;
+      }
+
+      .game-ad-inner {
+        position: static;
+        max-width: 100%;
+      }
+
+      .adplus-sidebar-slot {
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .game-layout {
+        width: calc(100% - 20px);
+        margin: 12px auto;
+      }
+    }
+  </style>
+
 </head>
+
 <body>
+
+  <!-- Game + Advertisement Sidebar -->
+  <div class="game-layout">
+
+    <!-- Existing Game iframe -->
     <div class="game-frame-wrap">
       <iframe
         src="game.html"
         title="Wordle Unlimited Game"
         id="game-iframe"
         loading="eager"
-        allow="fullscreen"
-      ></iframe>
+        allow="fullscreen">
+      </iframe>
     </div>
-  <!-- Game iframe -->
+
+    <!-- Responsive Advertisement Sidebar -->
+    <aside class="game-ad-sidebar">
+      <div class="game-ad-inner">
+
+        <div
+          id="adplus-responsive-2"
+          data-max-height="600"
+          class="adplus-sidebar-slot">
+        </div>
+
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- Existing Article -->
   <main class="wrap">
 
-
-    <!-- Article (boxed like a blog) -->
     <article id="article-section" class="card">
+
       <h1>Wordle Unlimited – Play Wordle as Much as You Want Without Limits</h1>
 
       <p>
@@ -180,33 +270,170 @@
       <p>Regular play improves spelling, memory, and vocabulary skills.</p>
 
       <h2>Conclusion</h2>
+
       <p>
         Wordle Unlimited is one of the best ways to enjoy the classic word puzzle game without limits. Whether you want to practice every day,
         challenge yourself with unlimited rounds, or simply enjoy a relaxing brain game, this version gives you everything the original offers and more.
       </p>
+
     </article>
+
   </main>
 
+  <!-- Existing Footer -->
   <footer class="site-footer">
     <div class="wrap">
       <p>Wordle Unlimited • © <span id="year"></span> All rights reserved.</p>
     </div>
   </footer>
 
+  <!-- Existing page scripts -->
   <script>
-    // insert current year
-    document.getElementById('year').textContent = new Date().getFullYear();
+    // Current year
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
 
-    // make iframe height responsive to viewport (optional improvement)
+    // Responsive game iframe height
     function resizeIframe() {
       var ifr = document.getElementById('game-iframe');
+
       if (!ifr) return;
-      // set a decent default height for desktops and smaller for mobile
-      var h = window.innerWidth > 800 ? Math.max(650, window.innerHeight * 0.6) : 600;
+
+      var h = window.innerWidth > 800
+        ? Math.max(650, window.innerHeight * 0.6)
+        : 600;
+
       ifr.style.height = h + 'px';
     }
+
     window.addEventListener('load', resizeIframe);
     window.addEventListener('resize', resizeIframe);
   </script>
+
+  <!-- All Google Publisher Tag ad initialization -->
+  <script>
+    window.googletag = window.googletag || {cmd: []};
+
+    googletag.cmd.push(function() {
+
+      var sidebarSlot = null;
+      var anchorSlot = null;
+      var interstitialSlot = null;
+
+      // Enable Single Request
+      googletag.pubads().enableSingleRequest();
+
+      // --------------------------------
+      // 1. Responsive Sidebar Ad
+      // --------------------------------
+
+      var el = document.getElementById('adplus-responsive-2');
+
+      if (el) {
+
+        var SIZES = [
+          [970,250],
+          [970,90],
+          [728,90],
+          [468,60],
+          [336,280],
+          [300,600],
+          [160,600],
+          [300,250],
+          [320,100],
+          [320,50],
+          [300,50]
+        ];
+
+        var maxH = parseInt(
+          el.getAttribute('data-max-height'),
+          10
+        ) || 600;
+
+        var w = el.clientWidth;
+
+        var matchingSizes = SIZES.filter(function(s) {
+          return s[0] <= w && s[1] <= maxH;
+        });
+
+        if (matchingSizes.length) {
+
+          el.style.minHeight =
+            Math.max.apply(
+              null,
+              matchingSizes.map(function(s) {
+                return s[1];
+              })
+            ) + 'px';
+
+          sidebarSlot = googletag.defineSlot(
+            '/21849154601,23079347111/Ad.Plus-Responsive-Display',
+            matchingSizes,
+            'adplus-responsive-2'
+          );
+
+          if (sidebarSlot) {
+            sidebarSlot
+              .setConfig({
+                collapseDiv: 'ON_NO_FILL'
+              })
+              .addService(googletag.pubads());
+          }
+
+        } else {
+          el.style.display = 'none';
+        }
+      }
+
+      // --------------------------------
+      // 2. Bottom Anchor Ad
+      // --------------------------------
+
+      anchorSlot = googletag.defineOutOfPageSlot(
+        '/21849154601,23079347111/Ad.Plus-Anchor',
+        googletag.enums.OutOfPageFormat.BOTTOM_ANCHOR
+      );
+
+      if (anchorSlot) {
+        anchorSlot.addService(googletag.pubads());
+      }
+
+      // --------------------------------
+      // 3. Interstitial Ad
+      // --------------------------------
+
+      interstitialSlot = googletag.defineOutOfPageSlot(
+        '/21849154601,23079347111/Ad.Plus-Interstitial',
+        googletag.enums.OutOfPageFormat.INTERSTITIAL
+      );
+
+      if (interstitialSlot) {
+        interstitialSlot.addService(googletag.pubads());
+      }
+
+      // --------------------------------
+      // Enable GPT Services Once
+      // --------------------------------
+
+      googletag.enableServices();
+
+      // Display sidebar ad
+      if (sidebarSlot) {
+        googletag.display('adplus-responsive-2');
+      }
+
+      // Display anchor ad
+      if (anchorSlot) {
+        googletag.display(anchorSlot);
+      }
+
+      // Display interstitial ad
+      if (interstitialSlot) {
+        googletag.display(interstitialSlot);
+      }
+
+    });
+  </script>
+
 </body>
 </html>
