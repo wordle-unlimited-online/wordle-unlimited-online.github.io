@@ -54,6 +54,36 @@
   <link rel="stylesheet" href="style.css">
 
   <!-- Do NOT load the game JS here. The game is loaded inside game.html (iframe). -->
+
+<script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<script>
+  window.googletag = window.googletag || {cmd: []};
+  var anchorSlot;
+  googletag.cmd.push(function() {
+    anchorSlot = googletag.defineOutOfPageSlot('/21849154601,23079347111/Ad.Plus-Anchor', googletag.enums.OutOfPageFormat.BOTTOM_ANCHOR);
+    if (!anchorSlot) return;
+    anchorSlot.addService(googletag.pubads());
+    googletag.pubads().enableSingleRequest();
+    googletag.enableServices();
+    googletag.display(anchorSlot);
+  });
+  setInterval(function(){ if (anchorSlot) googletag.pubads().refresh([anchorSlot]); }, 30000);
+</script>
+
+  <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js" crossorigin="anonymous"></script>
+<script>
+  window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function() {
+    var interstitialSlot = googletag.defineOutOfPageSlot('/21849154601,23079347111/Ad.Plus-Interstitial', googletag.enums.OutOfPageFormat.INTERSTITIAL);
+    if (interstitialSlot) interstitialSlot.addService(googletag.pubads());
+    googletag.pubads().enableSingleRequest();
+    googletag.enableServices();
+    googletag.display(interstitialSlot);
+  });
+</script>
+
+
+  
 </head>
 <body>
     <div class="game-frame-wrap">
