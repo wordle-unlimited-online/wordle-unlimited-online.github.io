@@ -83,9 +83,53 @@
 </script>
 
 
+
+  <style>
+
+    
+/* Left Side Advertisement */
+.side-ad {
+    position: fixed;
+    width: 160px;
+    height: 600px;
+    top: 50%;
+    left: calc(50% - 600px - 170px);
+    transform: translateY(-50%);
+    z-index: 999;
+    overflow: hidden;
+}
+
+/* Hide side advertisement on smaller screens */
+@media screen and (max-width: 1539px) {
+    .side-ad {
+        display: none;
+    }
+}
+</style>
   
 </head>
 <body>
+
+<!-- Left Side Advertisement -->
+<div class="side-ad" aria-label="Advertisement">
+  <script>
+    var atOptions = {
+      'key': 'aa2b783f87bccc369c739e26980f4164',
+      'format': 'iframe',
+      'height': 600,
+      'width': 160,
+      'params': {}
+    };
+  </script>
+  <script
+    data-cfasync="false"
+    src="https://bauval.org/22/aa2b783f87bccc369c739e26980f4164">
+  </script>
+</div>
+
+
+
+  
     <div class="game-frame-wrap">
       <iframe
         src="game.html"
